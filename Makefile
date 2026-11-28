@@ -66,6 +66,8 @@ OBJS		= $(SRCS:.c=.o)
 
 all: $(NAME)
 
+bonus: $(NAME)
+
 $(NAME): $(OBJS)
 	$(AR) $(ARFLAGS) $@ $^
 
@@ -87,4 +89,4 @@ fclean: clean
 
 re: fclean all
 
-.PHONY: all test norm clean fclean re
+.PHONY: all bonus test norm clean fclean re
